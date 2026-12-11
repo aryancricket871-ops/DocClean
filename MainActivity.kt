@@ -175,7 +175,6 @@ class MainActivity : ComponentActivity() {
 
         val pickRow = LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
-            topMargin = dp(8)
         }
         btnCamera = Button(this).apply {
             text = "Take Photo"
@@ -577,7 +576,7 @@ class MainActivity : ComponentActivity() {
                 end++
             }
 
-            val p = doc.startPage(PdfDocument.PageInfo.Builder(pw, ph, pageNum).create())
+            val p = doc.startPage(PdfDocument.PageInfo.Builder(pw, ph, number).create())
             val c = p.canvas
             c.drawColor(Color.WHITE)
             c.drawText(
