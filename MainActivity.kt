@@ -576,7 +576,7 @@ class MainActivity : ComponentActivity() {
                 end++
             }
 
-            val p = doc.startPage(PdfDocument.PageInfo.Builder(pw, ph, number).create())
+            val p = doc.startPage(PdfDocument.PageInfo.Builder(pw, ph, pageNum).create())
             val c = p.canvas
             c.drawColor(Color.WHITE)
             c.drawText(
